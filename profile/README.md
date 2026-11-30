@@ -1,5 +1,9 @@
 <p align="center">
-  <img src="mark.svg" width="200" height="200" alt="WWW Studios">
+  <img src="banner.png" width="100%" alt="WWW Studios: Pushing the frontier of HUMAN–AI interfusion in art, science, technology and beyond.">
+</p>
+
+<p align="center">
+  <img src="hero.svg" width="220" height="220" alt="WWW Studios trishul mark">
 </p>
 
 <h1 align="center">WWW Studios</h1>
