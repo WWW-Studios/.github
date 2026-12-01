@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.png" width="100%" alt="WWW SuperStudios: Pushing the frontier of HUMAN–AI interfusion across the arts, the sciences, technology and beyond.">
+  <img src="banner.png" width="100%" alt="WWW SuperStudios: Pushing the frontier of HUMAN–AI interfusion across the arts, the sciences, technology and beyond">
 </p>
 
 <p align="center">
@@ -8,7 +8,7 @@
 
 <h1 align="center">WWW SuperStudios</h1>
 
-<p align="center"><b>Pushing the frontier of HUMAN–AI interfusion across the arts, the sciences, technology and beyond.</b></p>
+<p align="center"><b>Pushing the frontier of HUMAN–AI interfusion across the arts, the sciences, technology and beyond</b></p>
 
 <p align="center">Music, film, games, software: made in-house by our artists and engineers through Interfusion, our own instrument.</p>
 
