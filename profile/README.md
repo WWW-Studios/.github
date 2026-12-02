@@ -13,3 +13,5 @@
 <p align="center">Music, film, games, software: made in-house by our artists and engineers through Interfusion, our own instrument.</p>
 
 <p align="center"><i>Interfusion opens by invitation.</i></p>
+
+<p align="center"><a href="https://wwwsuperstudios.com/gh"><b>wwwsuperstudios.com</b></a> · join the Interfusion waitlist · <a href="mailto:hello@wwwsuperstudios.com">hello@wwwsuperstudios.com</a></p>
